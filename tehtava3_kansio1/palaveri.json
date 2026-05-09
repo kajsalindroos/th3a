@@ -1,0 +1,21 @@
+{
+    "palaverin_aihe": "Vuoden tärkein kokous",
+    "palaverin_kesto": "3,5h",
+    "palaverin_paikka": "Helsinginkatu 3B, Helsinki, 00520",
+    "palaverin_alkamisaika": "20.08.2026 klo 12:30",
+    "osallistuja_lukumaara": "4",
+    "osallistuja_nimet": [
+        {
+            "nimi": "Oliver Hattunen"
+        },
+        {
+            "nimi": "Jenni Korhonen"
+        },
+        {
+            "nimi": "Aino Vuorela"
+        },
+        {
+            "nimi": "Joonas Palmu"
+        }
+    ]
+}
